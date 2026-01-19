@@ -1,0 +1,12 @@
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* We can hide the title for the TV card view or make it small/part of the card. 
+   For a "single card" request usually the card is the focus. 
+   I will remove the separate app title to focus on the card itself, 
+   or we can keep it subtle. Let's remove it for now to maximize card size. */

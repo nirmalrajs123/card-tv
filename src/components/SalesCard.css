@@ -1,0 +1,167 @@
+.sales-card {
+    background: #12121e;
+    background: linear-gradient(160deg, #1a1a2e 0%, #0f0f1a 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    padding: 0;
+    width: 1280px;
+    height: 720px;
+    max-width: 95vw;
+    box-shadow: 0 60px 120px rgba(0, 0, 0, 0.9);
+    display: flex;
+    overflow: hidden;
+    font-family: 'Outfit', 'Inter', sans-serif;
+    color: #fff;
+    position: relative;
+}
+
+/* Left Section */
+.left-section {
+    flex: 0 0 500px;
+    background: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: 0;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.image-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.destination-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    opacity: 1;
+    transition: transform 0.8s ease;
+}
+
+.left-section:hover .destination-image {
+    transform: scale(1.05);
+}
+
+.branding-info {
+    text-align: center;
+    background: linear-gradient(to top, rgba(10, 10, 20, 0.95) 0%, rgba(10, 10, 20, 0.6) 80%, transparent 100%);
+    width: 100%;
+    padding: 40px 20px;
+    backdrop-filter: blur(8px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.branding-info .label-text {
+    display: block;
+    font-size: 1rem;
+    color: #a5b4fc;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.name-value {
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+.date-text {
+    display: block;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+/* Right Section */
+.right-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.details-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 24px 40px;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    flex: 1;
+    transition: all 0.4s ease;
+}
+
+.detail-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+}
+
+.detail-label {
+    font-size: 0.9rem;
+    color: #6c6c8c;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.detail-value {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.total-section {
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.2) 0%, rgba(129, 140, 248, 0.1) 100%);
+    border: 1px solid rgba(129, 140, 248, 0.4);
+}
+
+.total-section .detail-label {
+    color: #a5b4fc;
+}
+
+.highlight-value {
+    font-size: 3.2rem;
+    background: linear-gradient(to right, #ffffff, #818cf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 40px rgba(129, 140, 248, 0.3);
+}
+
+@media (max-height: 800px) {
+    .sales-card {
+        height: 95vh;
+    }
+}
